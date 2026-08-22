@@ -1,0 +1,38 @@
+# ----------------------------- Python -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 测试 / 覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 打包
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+
+# --------------------- 项目数据（按需保留） ---------------------
+# 原始导入数据不纳入版本控制
+data/raw/*
+!data/raw/.gitkeep
+
+# 清洗后数据库与中间产物不纳入版本控制
+data/processed/*
+!data/processed/.gitkeep
+
+# 示例数据集保留在版本控制中
+!data/sample/

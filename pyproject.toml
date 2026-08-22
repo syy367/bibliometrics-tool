@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bibliometrics"
+version = "0.1.0"
+description = "毕业设计：文献计量学分析软件（文献数据采集 / 清洗存储 / 计量分析 / 可视化）"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "plotly>=5.0",
+    "networkx>=3.0",
+    "pyyaml>=6.0",
+    "requests>=2.28",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

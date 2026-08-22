@@ -1,0 +1,30 @@
+project:
+  name: "毕设-文献计量学软件"
+  version: "0.1.0"
+  description: "面向毕业设计的文献计量学分析软件（Python + Streamlit）"
+
+paths:
+  raw_data: "data/raw"            # 用户导入的原始文献数据（WOS/Scopus/CNKI 导出）
+  processed_data: "data/processed"  # 清洗后数据与 SQLite 数据库
+  sample_data: "data/sample"      # 示例数据集
+  db: "data/processed/bibliometrics.db"
+
+collection:
+  pubmed:
+    base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    email: "your_email@example.com"   # NCBI E-utilities 要求提供联系邮箱，请替换为本人邮箱
+    tool: "bibliometrics-tool"
+    api_key: ""                        # 可选：NCBI API key，提升速率限制
+  crossref:
+    base_url: "https://api.crossref.org/works"
+  request_timeout: 30
+
+analysis:
+  top_n: 20                 # 榜单默认展示条数
+  min_year: 2000            # 趋势分析起始年份
+  cooccurrence_threshold: 2 # 共现网络最小共现次数
+
+app:
+  page_title: "文献计量学分析软件"
+  layout: "wide"            # Streamlit 页面布局
+  sidebar_state: "expanded"
